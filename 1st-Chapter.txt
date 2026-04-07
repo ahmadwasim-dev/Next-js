@@ -1,0 +1,8 @@
+                                        Next-Js
+it is a full stack framework.
+we used type script . inn this series.
+basically we have two page the one is page.tsx and the other is layout.tsx
+the page define about web-page || The layout explain the about .
+we used in layout above return ---> children (in this it tells about types)
+
+we used Acernity for effect.

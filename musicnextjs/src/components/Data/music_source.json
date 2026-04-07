@@ -1,0 +1,104 @@
+{
+  "courses": [
+    {
+      "id": 1,
+      "title": "Guitar Fundamentals",
+      "slug": "guitar-fundamentals",
+      "description": "Learn the basics of playing guitar with our comprehensive beginner's course.",
+      "price": 99.99,
+      "instructor": "John Doe",
+      "isFeatured": true,
+      "image": "/courses/guitar.jpg"
+    },
+    {
+      "id": 2,
+      "title": "Piano for Beginners",
+      "slug": "piano-for-beginners",
+      "description": "Start your journey to becoming a pianist with easy-to-follow lessons.",
+      "price": 89.99,
+      "instructor": "Jane Smith",
+      "isFeatured": false,
+      "image": "/courses/piano.jpg"
+    },
+    {
+      "id": 3,
+      "title": "Advanced Drumming",
+      "slug": "advanced-drumming",
+      "description": "Master advanced drumming techniques and rhythms in this intensive course.",
+      "price": 120.0,
+      "instructor": "Mike Johnson",
+      "isFeatured": true,
+      "image": "/courses/drums.jpg"
+    },
+    {
+      "id": 4,
+      "title": "Violin Essentials",
+      "slug": "violin-essentials",
+      "description": "Discover the essentials of playing violin, from posture to advanced bowing.",
+      "price": 110.0,
+      "instructor": "Emily Davis",
+      "isFeatured": false,
+      "image": "/courses/violin.jpg"
+    },
+    {
+      "id": 5,
+      "title": "Singing Basics",
+      "slug": "singing-basics",
+      "description": "Learn proper breathing, pitch control, and vocal techniques for beginners.",
+      "price": 75.0,
+      "instructor": "Sarah Lee",
+      "isFeatured": true,
+      "image": "/courses/singing.jpg"
+    },
+    {
+      "id": 6,
+      "title": "Music Theory 101",
+      "slug": "music-theory-101",
+      "description": "Understand the fundamentals of music theory and improve your musical skills.",
+      "price": 65.5,
+      "instructor": "Robert Brown",
+      "isFeatured": false,
+      "image": "/courses/theory.jpg"
+    },
+    {
+      "id": 7,
+      "title": "Electronic Music Production",
+      "slug": "electronic-music-production",
+      "description": "Learn to produce electronic music using modern DAWs and techniques.",
+      "price": 130.0,
+      "instructor": "David Wilson",
+      "isFeatured": true,
+      "image": "/courses/edm.jpg"
+    },
+    {
+      "id": 8,
+      "title": "Jazz Improvisation",
+      "slug": "jazz-improvisation",
+      "description": "Develop your jazz improvisation skills on piano, guitar, or saxophone.",
+      "price": 95.0,
+      "instructor": "Linda Martinez",
+      "isFeatured": false,
+      "image": "/courses/jazz.jpg"
+    },
+    {
+      "id": 9,
+      "title": "Songwriting Masterclass",
+      "slug": "songwriting-masterclass",
+      "description": "Learn how to write compelling lyrics, melodies, and chord progressions.",
+      "price": 85.0,
+      "instructor": "Kevin Thompson",
+      "isFeatured": true,
+      "image": "/courses/songwriting.jpg"
+    },
+    {
+      "id": 10,
+      "title": "Flute for Beginners",
+      "slug": "flute-for-beginners",
+      "description": "Get started with flute and learn to play beautiful melodies from day one.",
+      "price": 70.0,
+      "instructor": "Jessica White",
+      "isFeatured": false,
+      "image": "/courses/flute.jpg"
+    }
+  ]
+}
